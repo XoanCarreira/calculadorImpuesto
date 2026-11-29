@@ -1,5 +1,6 @@
 # Calculadora de Impuestos
 
+
 ## Descripción
 Calcula la suma de una tasa (21%) a una cantidad neta
 
@@ -16,8 +17,9 @@ Clonar desde GitHub
 git clone https://github.com/XoanCarreira/Calculadora-impuestos.git
 
 ```
-## Comandos disponibles
 
+
+## Comandos disponibles
 Instalación local de dependencias
 ```bash
 npm install

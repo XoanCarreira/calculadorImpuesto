@@ -1,6 +1,6 @@
 /**
  * Calcula el importe final con impuestos del 21 % a partir de una cantidad dada
- * @param {number} neto Importe sin impuestos, en euros
+ * @param {number} neto Importe sin impuestos
  * @param {number} [tasa=21] Tipo impositivo en porcentage
  * @returns {number} Importe final con impuestos
  * @throws {TypeError} Si no es un número
