@@ -1,0 +1,24 @@
+{
+  "name": "calculadorimpuesto",
+  "version": "1.0.0",
+  "description": "Calcula la suma de una tasa (21%) a una cantidad neta",
+  "main": "calculador.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/XoanCarreira/calculadorImpuesto.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/XoanCarreira/calculadorImpuesto/issues"
+  },
+  "homepage": "https://github.com/XoanCarreira/calculadorImpuesto#readme",
+  "devDependencies": {
+    "jsdoc": "^4.0.5"
+  }
+}
