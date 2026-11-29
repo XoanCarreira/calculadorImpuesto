@@ -1,0 +1,9 @@
+# Ignora modulos Node
+node_modules/
+
+# Ignora ficheros .env
+.env
+
+# Ignora registros
+*.log
+
