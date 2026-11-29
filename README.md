@@ -24,3 +24,8 @@ Instalación local de dependencias
 ```bash
 npm install
 ```
+Instalacion CI
+```bash
+npm ci
+```
+
