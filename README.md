@@ -29,3 +29,4 @@ Instalacion CI
 npm ci
 ```
 
+Versión: v1.0
