@@ -29,3 +29,4 @@ Instalacion CI
 npm ci
 ```
 
+Version: v1.0 FEATURE
