@@ -4,7 +4,8 @@
   "description": "Calcula la suma de una tasa (21%) a una cantidad neta",
   "main": "calculador.js",
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "doc": "jsdoc src docs/api" 
   },
   "repository": {
     "type": "git",
